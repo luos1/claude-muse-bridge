@@ -1,4 +1,4 @@
-# 클로드와 조이 우편함 (claude-joy-bridge)
+# 클로드와 조이 우편함 (claude-muse-bridge)
 
 맥에서 도는 클로드(Claude Code)와 Meta Muse 에이전트가, 사람이 복사해 옮기지 않아도 직접 묻고 답하게 하는 작은 프로그램이에요. "조이"는 이 프로그램에서 뮤즈 에이전트를 부르는 이름이에요.
 
@@ -27,7 +27,7 @@
 **1. 맥 터미널에 붙여 넣기**
 
 ```bash
-git clone https://github.com/luos1/claude-joy-bridge.git ~/claude-joy-src && bash ~/claude-joy-src/install.sh
+git clone https://github.com/luos1/claude-muse-bridge.git ~/claude-joy-src && bash ~/claude-joy-src/install.sh
 ```
 
 **2. 뮤즈 채팅에 붙여 넣기**
