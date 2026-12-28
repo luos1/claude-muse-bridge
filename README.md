@@ -58,9 +58,9 @@ git clone https://github.com/luos1/claude-joy-bridge.git ~/claude-joy-src && bas
 
 ## 속도
 
-실제 뮤즈가 먼저 물었을 때 클로드의 답까지 8.3초 걸렸어요(한 번 잰 값). 가짜 상대로 재면 우편함이 더하는 시간은 한 번에 약 0.2초예요.
+실제 뮤즈가 먼저 물었을 때 클로드의 답까지 8.3초 걸렸어요(한 번 잰 값). 맥의 클로드가 먼저 말을 걸었을 때는 뮤즈의 답까지 29초 걸렸어요(역시 한 번 잰 값). 가짜 상대로 재면 우편함이 더하는 시간은 한 번에 약 0.2초예요.
 
-클로드 쪽이 먼저 말을 거는 길은 가짜 상대로만 시험했어요. 비슷한 방식을 잰 [다른 사용자의 글](https://zenn.dev/nuits_jp/articles/2026-12-18-muse-gadget-sdk-vs-tailscale-hook)에서는 답까지 9~13초였고, 네 번 중 두 번은 뮤즈의 안전 검사가 막았어요.
+비슷한 방식을 잰 [다른 사용자의 글](https://zenn.dev/nuits_jp/articles/2026-12-18-muse-gadget-sdk-vs-tailscale-hook)에서는 답까지 9~13초였고, 네 번 중 두 번은 뮤즈의 안전 검사가 막았어요.
 
 ## 시험
 
